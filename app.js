@@ -30,7 +30,7 @@ function renderStudy() {
   TOPICS.forEach((t, i) => {
     const sec = document.createElement("section");
     sec.className = "topic"; sec.id = t.id; sec.style.setProperty("--tc", COLORS[i]);
-    sec.innerHTML = `<div class="topic-head"><div class="num">Part ${t.num}</div><h2>${t.title}</h2><p class="big">${t.big}</p></div>`;
+    sec.innerHTML = `<div class="topic-head"><h2>${t.num}. ${t.title}</h2><p class="big">${t.big}</p></div>`;
     const g = document.createElement("div"); g.className = "tgroup";
     g.innerHTML = `<a href="#${t.id}">${t.num}. ${t.title}</a><ul></ul>`;
     t.concepts.forEach(c => {
