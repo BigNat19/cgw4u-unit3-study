@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGW4U Unit 3 Study Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="course">CGW4U · Unit 3</span>
+    <h1>Interdependence &amp; Inequality</h1>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-view="study" role="tab">Study guide</button>
+    <button class="tab" data-view="cards" role="tab">Flashcards</button>
+    <button class="tab" data-view="quiz" role="tab">Quiz me</button>
+  </nav>
+</header>
+
+<main>
+  <!-- STUDY -->
+  <section id="view-study" class="view active">
+    <div class="study-layout">
+      <aside class="toc">
+        <input id="search" type="search" placeholder="Search notes…" aria-label="Search notes">
+        <div class="progress-wrap"><div class="progress-label"><span id="known-count">0</span> of <span id="known-total">0</span> concepts marked known</div><div class="bar"><div id="known-bar"></div></div></div>
+        <nav id="toc"></nav>
+      </aside>
+      <div id="notes" class="notes"></div>
+    </div>
+  </section>
+
+  <!-- FLASHCARDS -->
+  <section id="view-cards" class="view">
+    <div class="cards-head">
+      <label>Topic <select id="card-topic"></select></label>
+      <label class="chk"><input type="checkbox" id="card-reverse"> Show definition first</label>
+      <button class="btn ghost" id="card-shuffle">Shuffle</button>
+    </div>
+    <div class="flash-wrap">
+      <div id="flash" class="flash" tabindex="0" aria-live="polite">
+        <div class="flash-inner">
+          <div class="face front"></div>
+          <div class="face back"></div>
+        </div>
+      </div>
+      <div class="flash-nav">
+        <button class="btn ghost" id="card-prev" aria-label="Previous card">← Prev</button>
+        <span id="card-pos"></span>
+        <button class="btn ghost" id="card-next" aria-label="Next card">Next →</button>
+      </div>
+      <p class="hint">Click the card or press Space to flip. Arrow keys move between cards.</p>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="view-quiz" class="view">
+    <div id="quiz-home">
+      <h2>Quiz yourself</h2>
+      <p class="lede">Your test: <b>25 multiple choice</b> · <b>5 matching</b> · <b>1 flowchart to label</b> · <b>3 political cartoons</b> · 44 marks.</p>
+      <div class="modes">
+        <button class="mode featured" data-mode="test">
+          <span class="mode-title">Full practice test</span>
+          <span class="mode-desc">Same format as the real test, marked out of 44. New questions each time.</span>
+        </button>
+        <button class="mode" data-mode="mc">
+          <span class="mode-title">Multiple choice drill</span>
+          <span class="mode-desc">Instant feedback after every question. Pick a topic.</span>
+        </button>
+        <button class="mode" data-mode="match">
+          <span class="mode-title">Matching</span>
+          <span class="mode-desc">Match 5 terms to their definitions.</span>
+        </button>
+        <button class="mode" data-mode="flow">
+          <span class="mode-title">Flowchart labeling</span>
+          <span class="mode-desc">Fill in the blanks of every flowchart from class.</span>
+        </button>
+        <button class="mode" data-mode="cartoon">
+          <span class="mode-title">Political cartoons</span>
+          <span class="mode-desc">Write an explanation, then compare with a model answer.</span>
+        </button>
+      </div>
+      <div id="history"></div>
+    </div>
+    <div id="quiz-body" hidden></div>
+  </section>
+</main>
+
+<footer class="foot">Made from the Unit 3 lecture slides and study list. Your progress is saved in this browser only.</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
